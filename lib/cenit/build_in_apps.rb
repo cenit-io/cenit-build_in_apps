@@ -37,7 +37,7 @@ module Cenit
         dir = "#{assets_dir}/#{dir}"
         Dir["#{dir}/**/*"].each do |file|
           next unless File.file?(file)
-          if file.ends_with?('.scss')
+          if file.end_with?('.scss')
             file = file[0..(file.length - 6)]
           end
           assets << file[(dir.length + 1)..file.length]
